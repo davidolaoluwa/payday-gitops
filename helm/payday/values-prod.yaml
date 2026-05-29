@@ -1,0 +1,3 @@
+api: { replicas: 3 }
+frontend: { replicas: 3 }
+ingress: { host: payday.localtest.me }
